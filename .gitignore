@@ -1,0 +1,16 @@
+# секреты — никогда не загружать
+.env
+
+# окружение и служебные файлы
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# рабочие данные бота (у каждого запуска свои)
+bot.log
+state.json
+state.tmp
+seen.json
+catalog.json
+*.bak-*
